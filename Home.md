@@ -1,3 +1,4 @@
 Welcome to the janes_clothing wiki!
 
-This program allows the viewing and adding of products and customers.
+This is a simple and easy to operate application that allows the viewing and adding of products and customers
+for Jane's clothing store.
